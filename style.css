@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+    background: #eaf3f8;
+    margin: 0;
+}
+
+#midp {
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    color: #243b53;
+}
+
+input {
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #315b78;
+    color: white;
+}
+
+#result {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#temperature,
+#humidity {
+    font-size: 20px;
+}
